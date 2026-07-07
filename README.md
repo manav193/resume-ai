@@ -1,11 +1,37 @@
-<div align="center">
+# ResumeAI
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+ResumeAI is a modern Android application that helps users create professional resumes with an intuitive interface and AI-assisted writing tools.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- Professional Resume Builder
+- AI Resume Summary Generator
+- AI Skills Suggestions
+- ATS-Friendly Resume Templates
+- PDF Export
+- Resume Preview
+- Search & Manage Resumes
+- Room Database
+- Dark Mode
+- Material 3 Design
+- Modern UI & Animations
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- Kotlin
+- Jetpack Compose
+- Material 3
+- MVVM Architecture
+- Navigation Compose
+- Room Database
+
+## Screenshots
+
+(Add screenshots here)
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/ResumeAI.git
