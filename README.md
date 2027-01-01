@@ -2,7 +2,7 @@
 
 ResumeAI is an Android resume-building application concept focused on guided content creation, ATS-friendly layouts, local resume management, and AI-assisted writing support.
 
-## Planned capabilities
+## Planned capabilities (not yet implemented)
 
 - Professional resume builder
 - AI-assisted summaries and skill suggestions
@@ -23,7 +23,7 @@ ResumeAI is an Android resume-building application concept focused on guided con
 
 ## Project status
 
-This repository currently documents the intended product and Android architecture. Verify the available source files and implemented features before treating the project as release-ready.
+**Not yet implemented.** This repository currently contains only this README. There is no Android/Gradle project, source code, tests, or lint configuration yet, so nothing can be built or run. The capabilities and technology listed above are planned, not delivered.
 
 ## Getting started
 
@@ -32,7 +32,7 @@ git clone https://github.com/manav193/resume-ai.git
 cd resume-ai
 ```
 
-Open the project in Android Studio when a Gradle-based Android project is present. Use the checked-in Gradle wrapper and project configuration as the source of truth for build commands.
+There are no build steps yet. Once a Gradle-based Android project is added, open it in Android Studio and use the checked-in Gradle wrapper (`./gradlew build`) as the source of truth for build commands.
 
 ## Screenshots
 
