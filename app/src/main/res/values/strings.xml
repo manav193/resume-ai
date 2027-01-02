@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ResumeAI</string>
+    <string name="action_sample">Sample</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_dark">Dark</string>
+    <string name="action_light">Light</string>
+    <string name="tab_edit">Edit</string>
+    <string name="tab_preview">ATS Preview</string>
+    <string name="ats_readiness_title">ATS Readiness</string>
+    <string name="ats_all_passed">All 5 ATS readiness checks passed.</string>
+    <string name="section_contact">Contact Details</string>
+    <string name="section_summary">Professional Summary</string>
+    <string name="section_skills">Skills</string>
+    <string name="section_experience">Work Experience</string>
+    <string name="section_education">Education</string>
+    <string name="label_full_name">Full name</string>
+    <string name="label_target_role">Target role</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_location">Location</string>
+    <string name="label_summary">Summary</string>
+    <string name="label_skills_input">Skills (comma or newline separated)</string>
+    <string name="label_suggested_skills">Suggested skills for your role</string>
+    <string name="label_experience_role">Job title</string>
+    <string name="label_experience_company">Company</string>
+    <string name="label_experience_duration">Duration</string>
+    <string name="label_experience_highlights">Key achievements (one bullet per line)</string>
+    <string name="label_education_degree">Degree</string>
+    <string name="label_education_institution">Institution</string>
+    <string name="label_education_year">Graduation year</string>
+    <string name="action_generate_summary">Generate Summary</string>
+    <string name="action_copy_ats_text">Copy ATS Text</string>
+    <string name="preview_empty_hint">Start filling in your details on the Edit tab or load the Sample draft to preview your ATS-friendly plain-text resume.</string>
+    <string name="snackbar_copied">Resume copied to clipboard</string>
+</resources>
